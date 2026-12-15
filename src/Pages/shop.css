@@ -1,0 +1,111 @@
+
+.shop {
+  width: 100%;
+}
+
+.collections-showcase,
+.popular,
+.essentials,
+.streetwear,
+.latest {
+  padding: 60px 5%;
+  text-align: center;
+}
+
+.collections-showcase h1,
+.popular h1,
+.essentials h1,
+.streetwear h1,
+.latest h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+}
+
+.collections-showcase > p,
+.popular > p,
+.essentials > p,
+.streetwear > p,
+.latest > p {
+  color: #777;
+  margin-bottom: 35px;
+}
+
+.collections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  text-align: left;
+}
+
+.collection-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  border: 1px solid #eee;
+  background: #fafafa;
+  overflow: hidden;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.collection-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+}
+
+.collection-card img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.collection-card-info {
+  padding: 18px 20px 22px;
+}
+
+.collection-card-info h2 {
+  font-size: 20px;
+  margin: 0 0 6px;
+}
+
+.collection-card-info p {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 12px;
+}
+
+.collection-card-info span {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.essentials,
+.latest {
+  background: #fafafa;
+}
+
+.popular-products,
+.latest-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 20px;
+  text-align: left;
+}
+
+@media (max-width: 768px) {
+  .collections-grid,
+  .popular-products,
+  .latest-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .collections-grid,
+  .popular-products,
+  .latest-products {
+    grid-template-columns: 1fr;
+  }
+}

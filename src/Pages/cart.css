@@ -1,0 +1,25 @@
+
+.cart-page {
+  padding: 50px 5%;
+  min-height: 70vh;
+  background: #fff;
+}
+
+.cart-page h1 {
+  font-size: 30px;
+  text-align: center;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin: 0 0 36px;
+}
+
+@media (max-width: 600px) {
+  .cart-page {
+    padding: 30px 4%;
+  }
+
+  .cart-page h1 {
+    font-size: 22px;
+    margin-bottom: 24px;
+  }
+}

@@ -1,0 +1,102 @@
+
+.login-signup {
+  width: 100%;
+  min-height: 75vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 50px 20px;
+  background: #f8f8f8;
+}
+
+.login-container {
+  width: 100%;
+  max-width: 500px;
+  background: white;
+  padding: 45px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+
+.login-container h1 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 35px;
+  letter-spacing: 2px;
+}
+
+.login-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-fields input {
+  width: 100%;
+  padding: 16px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 15px;
+}
+
+.login-fields input:focus {
+  border-color: #171717;
+}
+
+.login-container > button {
+  width: 100%;
+  padding: 16px;
+  margin-top: 25px;
+  background: #171717;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.login-switch {
+  margin-top: 25px;
+  text-align: center;
+  color: #777;
+}
+
+.login-switch span {
+  color: #171717;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login-terms {
+  text-align: center;
+  font-size: 12px;
+  color: #888;
+  margin-top: 25px;
+}
+
+.back-home {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  color: #171717;
+}
+
+@media (max-width: 500px) {
+  .login-container {
+    padding: 25px;
+  }
+}
+
+.auth-message {
+  margin-top: 18px;
+  text-align: center;
+  font-size: 14px;
+  color: #333;
+  line-height: 1.5;
+}
+
+.login-container button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.login-switch span {
+  cursor: pointer;
+}

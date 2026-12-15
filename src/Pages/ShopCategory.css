@@ -1,0 +1,36 @@
+
+.shop-category {
+  padding: 40px 5%;
+}
+
+.shop-category-header {
+  margin-bottom: 35px;
+}
+
+.shop-category-header h1 {
+  font-size: 36px;
+  text-transform: capitalize;
+}
+
+.shop-category-header p {
+  color: #777;
+  margin-top: 10px;
+}
+
+.shop-category-products {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px 20px;
+}
+
+@media (max-width: 768px) {
+  .shop-category-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .shop-category-products {
+    grid-template-columns: 1fr;
+  }
+}

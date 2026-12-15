@@ -1,0 +1,1 @@
+Place your logo, cart icon, product images, and other static assets in this folder.\n
