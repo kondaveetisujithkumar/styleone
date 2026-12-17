@@ -76,14 +76,20 @@ const CartItems = () => {
         <h2>Cart Total</h2>
         <p>Total: <strong>₹{totalAmount}</strong></p>
 
-        <a
-          href={whatsappUrl}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="checkout-btn"
-        >
-          CHECKOUT VIA WHATSAPP
-        </a>
+        {user ? (
+          <a
+            href={whatsappUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="checkout-btn"
+          >
+            CHECKOUT VIA WHATSAPP
+          </a>
+        ) : (
+          <Link to="/login" className="checkout-btn">
+            LOGIN TO CHECKOUT
+          </Link>
+        )}
       </div>
 
     </div>

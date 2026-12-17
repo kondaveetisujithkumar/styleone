@@ -59,8 +59,9 @@ export const ShopProvider = ({ children }) => {
     );
   }, [cartItems]);
 
-  // Add product to cart
+  // Add product to cart (requires authenticated user)
   const addToCart = (product, size) => {
+    if (!user) return false;
     setCartItems((currentItems) => [
       ...currentItems,
       {
@@ -69,6 +70,7 @@ export const ShopProvider = ({ children }) => {
         cartId: `${product.id}-${size}-${Date.now()}`
       }
     ]);
+    return true;
   };
 
   // Remove product from cart

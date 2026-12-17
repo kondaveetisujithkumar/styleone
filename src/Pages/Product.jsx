@@ -1,5 +1,5 @@
 
-import { useParams } from 'react-router-dom';
+import { useNavigate, useParams } from 'react-router-dom';
 import { useState } from 'react';
 import products from '../data/products';
 import Item from '../Components/Item/Item';
@@ -8,12 +8,13 @@ import './product.css';
 
 const Product = () => {
   const { productId } = useParams();
+  const navigate = useNavigate();
   const product = products.find(
     (item) => item.id === Number(productId)
   );
 
   const [selectedSize, setSelectedSize] = useState('');
-  const { addToCart } = useShop();
+  const { addToCart, user } = useShop();
 
   if (!product) {
     return <h2>Product not found</h2>;
@@ -28,6 +29,12 @@ const Product = () => {
     .slice(0, 3);
 
   const handleAddToCart = () => {
+    if (!user) {
+      alert('Please login first to add items to your cart.');
+      navigate('/login');
+      return;
+    }
+
     if (!selectedSize) {
       alert('Please select a size');
       return;
