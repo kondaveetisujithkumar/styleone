@@ -38,6 +38,7 @@ export const ShopProvider = ({ children }) => {
       console.error('Error signing out:', error);
       throw error;
     }
+    setCartItems([]);
   };
 
   // Load saved cart items when the application starts

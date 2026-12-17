@@ -81,10 +81,11 @@ const Product = () => {
           </div>
 
           <button
+            type="button"
             className="add-cart-btn"
             onClick={handleAddToCart}
           >
-            ADD TO CART
+            {user ? 'ADD TO CART' : 'LOGIN TO ADD TO CART'}
           </button>
 
           <div className="product-info">
